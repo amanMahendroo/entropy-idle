@@ -1,0 +1,24 @@
+.nav-container {
+	position: fixed;
+	top: 0;
+	z-index: 1;
+}
+
+.nav-button {
+	width: 200px;
+	height: 60px;
+	display: block;
+	background-color: #1e1e2f;
+	color: #e0e0e0;
+	border: none;
+	cursor: pointer;
+	margin-bottom: 1px;
+	line-height: 1.5;
+	overflow: hidden;
+	border-left: transparent 5px solid;
+	font-size: 1.2em;
+}
+
+.active-button {
+	border-left: #0ff 5px solid;
+}

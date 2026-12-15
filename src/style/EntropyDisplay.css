@@ -1,0 +1,16 @@
+.entropy-display {
+	position: absolute;
+	text-align: center;
+	height: calc(20vh - 40px);
+	width: calc(100vw - 300px);
+	margin-left: 250px;
+}
+
+.entropy-value {
+	font-size: 2em;
+}
+
+.entropy-rate {
+	font-size: 1.2em;
+	color: #6ff;
+}

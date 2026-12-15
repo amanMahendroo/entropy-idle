@@ -1,0 +1,11 @@
+:root {
+	font-family: "Exo 2", sans-serif;
+	/* font-weight: 100; */
+}
+
+.lucide {
+	display: inline-block;
+	vertical-align: -0.125em;
+	width: 1em;
+	height: 1em;
+}

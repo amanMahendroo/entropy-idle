@@ -1,0 +1,35 @@
+.buy-button {
+	background-color: #1e1e2f;
+	color: #e0e0e0;
+	border: none;
+	/* font-weight: bold; */
+	/* padding: 10px 20px; */
+	width: 200px;
+	margin-top: 10px;
+	cursor: pointer;
+	border-radius: 4px;
+	line-height: 1.5;
+	overflow: hidden;
+}
+
+.buy-button:disabled {
+	background-color: #10101f;
+	cursor: not-allowed;
+}
+
+.overlay {
+	position: relative;
+	height: 5px;
+	/* bottom: 10px; */
+	left: -10px;
+}
+
+.bought-overlay {
+	background-color: #0aa;
+	z-index: 1;
+	bottom: -5px;
+}
+
+.canbuy-overlay {
+	background-color: #6ff;
+}

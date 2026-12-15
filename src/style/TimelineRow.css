@@ -1,0 +1,32 @@
+.timeline-row {
+	position: relative;
+	width: 95%;
+	margin: 0 2.5%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 5px 0;
+}
+
+.timeline-amount {
+	position: absolute;
+	/* font-size: 1em; */
+	color: #e0e0e0;
+	left: 30%;
+	top: 40%;
+}
+
+.timeline-multiplier {
+	/* position: absolute; */
+	font-size: 0.7em;
+	color: #aaa;
+	/* display: inline-block; */
+}
+
+.timeline-rate {
+	/* position: absolute; */
+	font-size: 0.7em;
+	color: #6ff;
+	/* display: inline-block; */
+	/* margin-left: 10px; */
+}

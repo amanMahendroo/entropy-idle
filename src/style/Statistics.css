@@ -1,0 +1,11 @@
+.stats-block {
+	position: relative;
+	width: 50%;
+	left: 25%;
+	text-align: center;
+}
+
+.stats-item {
+	height: 2em;
+	line-height: 2em;
+}

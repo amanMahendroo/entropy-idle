@@ -1,0 +1,4 @@
+.timeline-list {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(45%, 1fr));
+}

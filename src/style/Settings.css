@@ -1,0 +1,71 @@
+.settings-container {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+}
+
+.settings-button {
+	background-color: #1e1e2f;
+	color: #e0e0e0;
+	border: none;
+	width: calc(50vw - 250px);
+	height: 60px;
+	margin: 50px;
+	font-size: 1.2em;
+	text-align: center;
+	cursor: pointer;
+	border-radius: 4px;
+	line-height: 1.5;
+	/* overflow: hidden; */
+}
+
+.settings-dropdown {
+	background-color: #1e1e2f;
+	color: #e0e0e0;
+	border: none;
+	width: calc(50vw - 250px);
+	height: 60px;
+	margin: 50px;
+	font-size: 1.2em;
+	position: relative;
+	/* text-align: center; */
+	/* cursor: pointer; */
+	/* border-radius: 4px; */
+	/* line-height: 1.5; */
+	/* overflow: hidden; */
+	/* appearance: none; */
+}
+
+.settings-select {
+	appearance: none;
+	height: 60px;
+	width: 100%;
+	position: absolute;
+	background: none;
+	font: inherit;
+	color: #e0e0e0;
+	text-align: center;
+	font-weight: bold;
+	border: none;
+	cursor: pointer;
+}
+
+.settings-error {
+	grid-column: 1 / -1;
+	margin: 0 50px;
+	color: #ff9a9a;
+}
+
+.select-icon {
+	position: absolute;
+	right: 0;
+	/* top: 50%; */
+	/* transform: translateY(-50%); */
+	height: 30px;
+	width: 30px;
+	padding: 15px;
+	pointer-events: none;
+	color: #fff;
+	/* font-size: 10em; */
+	/* z-index: 2; */
+	/* display: block; */
+}
