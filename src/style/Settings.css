@@ -4,8 +4,8 @@
 }
 
 .settings-button {
-	background-color: #1e1e2f;
-	color: #e0e0e0;
+	background-color: var(--bg-light);
+	color: var(--text-color);
 	border: none;
 	width: calc(50vw - 250px);
 	height: 60px;
@@ -19,8 +19,8 @@
 }
 
 .settings-dropdown {
-	background-color: #1e1e2f;
-	color: #e0e0e0;
+	background-color: var(--bg-light);
+	color: var(--text-color);
 	border: none;
 	width: calc(50vw - 250px);
 	height: 60px;
@@ -42,7 +42,7 @@
 	position: absolute;
 	background: none;
 	font: inherit;
-	color: #e0e0e0;
+	color: var(--text-color);
 	text-align: center;
 	font-weight: bold;
 	border: none;
@@ -58,14 +58,9 @@
 .select-icon {
 	position: absolute;
 	right: 0;
-	/* top: 50%; */
-	/* transform: translateY(-50%); */
 	height: 30px;
 	width: 30px;
 	padding: 15px;
 	pointer-events: none;
-	color: #fff;
-	/* font-size: 10em; */
-	/* z-index: 2; */
-	/* display: block; */
+	color: var(--text-color);
 }

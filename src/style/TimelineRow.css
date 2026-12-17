@@ -11,7 +11,7 @@
 .timeline-amount {
 	position: absolute;
 	/* font-size: 1em; */
-	color: #e0e0e0;
+	color: var(--text-color);
 	left: 30%;
 	top: 40%;
 }
@@ -19,14 +19,14 @@
 .timeline-multiplier {
 	/* position: absolute; */
 	font-size: 0.7em;
-	color: #aaa;
+	color: var(--locked-color);
 	/* display: inline-block; */
 }
 
 .timeline-rate {
 	/* position: absolute; */
 	font-size: 0.7em;
-	color: #6ff;
+	color: var(--hl-light);
 	/* display: inline-block; */
 	/* margin-left: 10px; */
 }

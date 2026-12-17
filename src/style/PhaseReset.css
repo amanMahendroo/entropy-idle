@@ -1,6 +1,6 @@
 .phase-reset-button {
-	background-color: #1e1e2f;
-	color: #e0e0e0;
+	background-color: var(--bg-dark);
+	color: var(--text-color);
 	border: none;
 	/* font-weight: bold; */
 	/* padding: 10px 20px; */
@@ -13,21 +13,21 @@
 }
 
 .phase-reset-button:disabled {
-	background-color: #10101f;
+	background-color: var(--bg-dark);
 	cursor: not-allowed;
 }
 
 .phase-reset-title {
-	color: #e0e0e0;
+	color: var(--text-color);
 	font-size: 2em;
 	/* font-weight: bold; */
 }
 
 .phase-reset-description {
-	color: #e0e0e0;
+	color: var(--text-color);
 }
 
 .phase-reset-cost {
 	margin-top: 5px;
-	color: #6ff;
+	color: var(--hl-light);
 }

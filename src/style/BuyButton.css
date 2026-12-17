@@ -1,6 +1,6 @@
 .buy-button {
-	background-color: #1e1e2f;
-	color: #e0e0e0;
+	background-color: var(--bg-light);
+	color: var(--text-color);
 	border: none;
 	/* font-weight: bold; */
 	/* padding: 10px 20px; */
@@ -13,7 +13,6 @@
 }
 
 .buy-button:disabled {
-	background-color: #10101f;
 	cursor: not-allowed;
 }
 
@@ -25,11 +24,11 @@
 }
 
 .bought-overlay {
-	background-color: #0aa;
+	background-color: var(--hl-dark);
 	z-index: 1;
 	bottom: -5px;
 }
 
 .canbuy-overlay {
-	background-color: #6ff;
+	background-color: var(--hl-light);
 }

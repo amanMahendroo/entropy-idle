@@ -1,6 +1,13 @@
 :root {
 	font-family: "Exo 2", sans-serif;
 	/* font-weight: 100; */
+  --primary-color: #2563eb;
+  --bg-light: #1e1e2f;
+	--bg-dark: #10101f;
+	--hl-dark: #0aa;
+	--hl-light: #6ff;
+  --locked-color: #666;
+	--text-color: #e0e0e0;
 }
 
 .lucide {

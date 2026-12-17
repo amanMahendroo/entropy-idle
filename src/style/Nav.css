@@ -8,8 +8,8 @@
 	width: 200px;
 	height: 60px;
 	display: block;
-	background-color: #1e1e2f;
-	color: #e0e0e0;
+	background-color: var(--bg-light);
+	color: var(--text-color);
 	border: none;
 	cursor: pointer;
 	margin-bottom: 1px;
@@ -20,5 +20,5 @@
 }
 
 .active-button {
-	border-left: #0ff 5px solid;
+	border-left: var(--hl-light) 5px solid;
 }

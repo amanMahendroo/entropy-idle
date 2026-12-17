@@ -49,10 +49,10 @@
 
 .popup-actions button {
 	padding: 0.6rem 1rem;
-	border: 1px solid #555b70;
+	border: 1px solid var(--text-color);
 	border-radius: 5px;
-	background: #252a3a;
-	color: #e0e0e0;
+	background: var(--bg-dark);
+	color: var(--text-color);
 	cursor: pointer;
 }
 
@@ -62,7 +62,6 @@
 }
 
 .popup-actions .danger-button {
-	border-color: #9a3942;
 	background: #762d36;
 }
 
@@ -76,9 +75,9 @@
 	width: 100%;
 	resize: vertical;
 	padding: 0.75rem;
-	border: 1px solid #555b70;
+	border: 1px solid var(--text-color);
 	border-radius: 5px;
-	background: #0f111a;
-	color: #e0e0e0;
+	background: var(--bg-dark);
+	color: var(--text-color);
 	font: inherit;
 }

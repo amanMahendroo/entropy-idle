@@ -8,7 +8,7 @@
 	position: relative;
 	width: 100%;
 	height: 25px;
-	background-color: #1e1e2f;
+	background-color: var(--bg-light);
 	border-radius: 2px;
 	overflow: hidden;
 }
@@ -16,12 +16,12 @@
 .progress-bar-fill {
 	position: absolute;
 	height: 100%;
-	background-color: #6ff;
+	background-color: var(--hl-light);
 }
 
 .progress-bar-text {
 	width: 100%;
 	text-align: center;
 	margin-top: 15px;
-	color: #e0e0e0;
+	color: var(--text-color);
 }

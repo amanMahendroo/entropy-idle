@@ -14,8 +14,8 @@
 	gap: 0.25rem;
 	padding: 0.9rem 1rem;
 	border-radius: 8px;
-	background: #1e1e2f;
-	color: #fff;
+	background: var(--bg-dark);
+	color: var(--text-color);
 	animation: achievement-notification-in 180ms ease-out;
 }
 

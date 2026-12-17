@@ -2,6 +2,7 @@ import PhaseReset from "../components/PhaseReset";
 import ProgressBar from "../components/ProgressBar";
 import TimelineList from "../components/TimelineList";
 import type { GameState } from "../types/game";
+import "../style/TimelineTab.css"
 
 interface TimelineTabProps {
 	state: GameState;

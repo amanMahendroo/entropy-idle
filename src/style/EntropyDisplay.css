@@ -12,5 +12,5 @@
 
 .entropy-rate {
 	font-size: 1.2em;
-	color: #6ff;
+	color: var(--hl-light);
 }
