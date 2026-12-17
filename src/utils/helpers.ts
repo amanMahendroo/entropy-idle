@@ -56,7 +56,7 @@ const standard = (num: Decimal): string => {
 	const ext = (index: number) => {
 		const basic = ["K", "M", "B", "T", "Qa", "Qi", "Sx", "Sp", "Oc", "No"];
 		const prefix = ["", "U", "D", "T", "Qa", "Qi", "Sx", "Sp", "Oc", "No"];
-		const suffix = ["Dc", "Vi", "Tg", "Qd", "Qi", "Sx", "Sp", "Oc", "No", "Ce"];
+		const suffix = ["", "Dc", "Vi", "Tg", "Qd", "Qi", "Sx", "Sp", "Oc", "No", "Ce"];
 		if (index < 10) return basic[index];
 		return `${prefix[index % 10]}${suffix[Math.floor(index / 10)]}`;
 	};

@@ -4,6 +4,7 @@
 	height: calc(20vh - 40px);
 	width: calc(100vw - 300px);
 	margin-left: 250px;
+	font-variant-numeric: tabular-nums;
 }
 
 .entropy-value {
